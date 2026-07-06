@@ -1,0 +1,4 @@
+interface:
+  display_name: "To Project Context"
+  short_description: "Create project-context.md and canonical-terms.md after PRD."
+  default_prompt: "Create docs/project-context.md and docs/canonical-terms.md from the existing project docs, clarifying missing context one question at a time."
